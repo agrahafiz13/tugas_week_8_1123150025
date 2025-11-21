@@ -66,8 +66,24 @@ class MyCardNight extends StatelessWidget {
               // contoh memotong gradient melengkung
               // dan jika tidak digunakan maka akan menjadi kotak
               clipBehavior: Clip.antiAlias,
-              child: Row(children: [
-                  
+              child: Row(
+                children: [
+                  //Container dengan circle avatar + image
+                  Container(
+                    decoration: BoxDecoration(shape: BoxShape.circle),
+                    //circle kita bisa tabs untuk short-cut
+                    //"circle"
+                    child: CircleAvatar(
+                      radius: 60,
+                      backgroundImage: AssetImage(
+                        "assets/images/robot-001.png",
+                      ),
+                    ), // CircleAvatar
+                  ), // Container
+                  // Text Name
+                  //Container dengan BoxDecoration Circular
+                  // dengan text "Flutter Developer"
+                  // Row dengan 3 Row
                 ],
               ),
             ),
