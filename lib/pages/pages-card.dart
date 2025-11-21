@@ -66,15 +66,9 @@ class MyCardNight extends StatelessWidget {
               // contoh memotong gradient melengkung
               // dan jika tidak digunakan maka akan menjadi kotak
               clipBehavior: Clip.antiAlias,
-              child: Container(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.topRight,
-                    end: Alignment.bottomLeft,
-                    colors: [Colors.blue, Colors.red],
-                  ), // LinearGradient
-                ), // BoxDecoration
-                child: Text("text", style: TextStyle(fontSize: 20.0)),
+              child: Row(children: [
+                  
+                ],
               ),
             ),
           ],
