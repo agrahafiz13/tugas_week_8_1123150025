@@ -20,7 +20,7 @@ class MyCardNight extends StatelessWidget {
                 padding: EdgeInsets.all(12.0),
                 child: Text(
                   "Card with color",
-                  style: TextStyle(fontSize: 16.0, color: Colors.white),
+                  style: TextStyle(fontSize: 16.0, fontWeight: FontWeight.bold),
                 ),
               ),
             ),
@@ -33,6 +33,48 @@ class MyCardNight extends StatelessWidget {
               child: Text(
                 "Container with color",
                 style: TextStyle(fontSize: 16.0),
+              ),
+            ),
+
+            Card(
+              elevation: 8,
+              color: Colors.grey,
+              child: Padding(
+                padding: const EdgeInsets.all(20.0),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('Tittle', style: TextStyle(fontSize: 20)),
+                    SizedBox(height: 12),
+                    Text(
+                      'Laga Terakhir Midoriya Izuku, sangat keren dan Op bisa solo lord sampe membabi buta',
+                      style: TextStyle(
+                        fontSize: 15,
+                        color: Colors.grey[700],
+                        height: 1.5,
+                      ),
+                      textAlign: TextAlign.justify,
+                    ),
+                  ],
+                ),
+              ),
+            ),
+
+            Card(
+              elevation: 8,
+              shadowColor: Colors.red,
+              // contoh memotong gradient melengkung
+              // dan jika tidak digunakan maka akan menjadi kotak
+              clipBehavior: Clip.antiAlias,
+              child: Container(
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                    begin: Alignment.topRight,
+                    end: Alignment.bottomLeft,
+                    colors: [Colors.blue, Colors.red],
+                  ), // LinearGradient
+                ), // BoxDecoration
+                child: Text("text", style: TextStyle(fontSize: 20.0)),
               ),
             ),
           ],
