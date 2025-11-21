@@ -11,8 +11,10 @@ class MyCardNight extends StatelessWidget {
         padding: const EdgeInsets.all(16.0),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
+
           children: [
-            const Card(
+            Card(
+              elevation: 8,
               color: Colors.red,
               child: Padding(
                 padding: EdgeInsets.all(12.0),
@@ -22,6 +24,7 @@ class MyCardNight extends StatelessWidget {
                 ),
               ),
             ),
+
             Container(
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(12.0),
