@@ -66,39 +66,65 @@ class MyCardNight extends StatelessWidget {
               // contoh memotong gradient melengkung
               // dan jika tidak digunakan maka akan menjadi kotak
               clipBehavior: Clip.antiAlias,
-              child: Padding(
-                padding: const EdgeInsets.all(8.0),
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    //Container dengan circle avatar + image
-                    Container(
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-                        border: Border.all(color: Colors.white, width: 4),
-                        boxShadow: [
-                          BoxShadow(
-                            color: Colors.black.withValues(alpha: 0.2),
-                            blurRadius: 10,
-                            //Offset (x,y) positif ke kanan
-                            offset: Offset(0, 5),
+              child: Container(
+                // Tambah gradient pada Card
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                    colors: [Colors.red, Colors.blue],
+                    begin: Alignment.topLeft,
+                    end: Alignment.bottomRight,
+                  ),
+                ),
+
+                child: Padding(
+                  padding: const EdgeInsets.all(8.0),
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      Column(
+                        children: [
+                          //Container dengan circle avatar + image
+                          Container(
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              border: Border.all(color: Colors.white, width: 4),
+                              boxShadow: [
+                                BoxShadow(
+                                  color: Colors.black.withValues(alpha: 0.2),
+                                  blurRadius: 10,
+                                  //Offset (x,y) positif ke kanan
+                                  offset: Offset(0, 5),
+                                ),
+                              ],
+                            ),
+                            //circle kita bisa tabs untuk short-cut
+                            //"circle"
+                            child: CircleAvatar(
+                              radius: 60,
+                              backgroundImage: AssetImage(
+                                "assets/images/decadep.png",
+                              ),
+                            ),
                           ),
+
+                          SizedBox(height: 10),
+
+                          // Text Name
+                          Text(
+                            "RadenZ",
+                            style: TextStyle(
+                              fontSize: 26.0,
+                              fontWeight: FontWeight.bold,
+                              color: Colors.white,
+                            ),
+                          ),
+                          //Container dengan BoxDecoration Circular
+                          // dengan text "Flutter Developer"
+                          // Row dengan 3 Row
                         ],
                       ),
-                      //circle kita bisa tabs untuk short-cut
-                      //"circle"
-                      child: CircleAvatar(
-                        radius: 60,
-                        backgroundImage: AssetImage(
-                          "assets/images/decadep.png",
-                        ),
-                      ), // CircleAvatar
-                    ), // Container
-                    // Text Name
-                    //Container dengan BoxDecoration Circular
-                    // dengan text "Flutter Developer"
-                    // Row dengan 3 Row
-                  ],
+                    ],
+                  ),
                 ),
               ),
             ),
