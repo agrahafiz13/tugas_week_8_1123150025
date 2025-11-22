@@ -118,6 +118,24 @@ class MyCardNight extends StatelessWidget {
                               color: Colors.white,
                             ),
                           ),
+                          Container(
+                            padding: EdgeInsets.symmetric(
+                              vertical: 6,
+                              horizontal: 12,
+                            ),
+                            decoration: BoxDecoration(
+                              color: Colors.blue,
+                              borderRadius: BorderRadius.circular(20),
+                            ), // BoxDecoration
+                            child: const Text(
+                              'Flutter Developer',
+                              style: TextStyle(
+                                fontSize: 16,
+                                color: Colors.white,
+                                fontWeight: FontWeight.w500,
+                              ), // TextStyle
+                            ), // Text
+                          ), // Container
                           //Container dengan BoxDecoration Circular
                           // dengan text "Flutter Developer"
                           // Row dengan 3 Row
