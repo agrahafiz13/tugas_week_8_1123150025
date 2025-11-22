@@ -71,8 +71,8 @@ class MyCardNight extends StatelessWidget {
                 decoration: BoxDecoration(
                   gradient: LinearGradient(
                     colors: [Colors.red, Colors.blue],
-                    begin: Alignment.topLeft,
-                    end: Alignment.bottomRight,
+                    begin: Alignment.bottomLeft,
+                    end: Alignment.topRight,
                   ),
                 ),
 
@@ -118,10 +118,11 @@ class MyCardNight extends StatelessWidget {
                               color: Colors.white,
                             ),
                           ),
+                          SizedBox(height: 10),
                           Container(
                             padding: EdgeInsets.symmetric(
                               vertical: 6,
-                              horizontal: 12,
+                              horizontal: 16,
                             ),
                             decoration: BoxDecoration(
                               color: Colors.blue,
@@ -133,12 +134,106 @@ class MyCardNight extends StatelessWidget {
                                 fontSize: 16,
                                 color: Colors.white,
                                 fontWeight: FontWeight.w500,
-                              ), // TextStyle
-                            ), // Text
-                          ), // Container
-                          //Container dengan BoxDecoration Circular
-                          // dengan text "Flutter Developer"
-                          // Row dengan 3 Row
+                              ),
+                            ),
+                          ),
+
+                          Row(
+                            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                            children: [
+                              Column(
+                                children: [
+                                  Text(
+                                    "25 year",
+                                    style: TextStyle(
+                                      fontSize: 22.0,
+                                      fontWeight: FontWeight.bold,
+                                      color: Colors.white,
+                                    ),
+                                  ),
+                                  SizedBox(height: 5),
+                                  Text(
+                                    "Experience",
+                                    style: TextStyle(
+                                      fontSize: 14.0,
+                                      color: Colors.white.withValues(
+                                        alpha: 0.5,
+                                      ),
+                                      fontWeight: FontWeight.bold,
+                                    ),
+                                  ),
+                                ],
+                              ),
+
+                              // Garis Vertikal
+                              SizedBox(
+                                height: 40,
+                                child: VerticalDivider(
+                                  color: Colors.black,
+                                  width: 50,
+                                  thickness: 1,
+                                ),
+                              ),
+
+                              Column(
+                                children: [
+                                  Text(
+                                    "25 year",
+                                    style: TextStyle(
+                                      fontSize: 22.0,
+                                      fontWeight: FontWeight.bold,
+                                      color: Colors.white,
+                                    ),
+                                  ),
+                                  SizedBox(height: 5),
+                                  Text(
+                                    "Experience",
+                                    style: TextStyle(
+                                      fontSize: 14.0,
+                                      color: Colors.white.withValues(
+                                        alpha: 0.5,
+                                      ),
+                                      fontWeight: FontWeight.bold,
+                                    ),
+                                  ),
+                                ],
+                              ),
+
+                              // Garis Vertikal
+                              SizedBox(
+                                height: 40,
+                                child: VerticalDivider(
+                                  color: Colors.black,
+                                  width: 50,
+                                  thickness: 1,
+                                ),
+                              ),
+
+                              Column(
+                                children: [
+                                  Text(
+                                    "25 year",
+                                    style: TextStyle(
+                                      fontSize: 22.0,
+                                      fontWeight: FontWeight.bold,
+                                      color: Colors.white,
+                                    ),
+                                  ),
+                                  SizedBox(height: 5),
+                                  Text(
+                                    "Experience",
+                                    style: TextStyle(
+                                      fontSize: 14.0,
+                                      color: Colors.white.withValues(
+                                        alpha: 0.5,
+                                      ),
+                                      fontWeight: FontWeight.bold,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ],
+                          ),
                         ],
                       ),
                     ],
