@@ -257,6 +257,17 @@ class MyCardNight extends StatelessWidget {
                 child: Row(
                   children: [
                     //Container Image
+                    Container(
+                      decoration: BoxDecoration(shape: BoxShape.circle),
+                      //Circle untuk shortcut
+                      //"Circle"
+                      child: CircleAvatar(
+                        radius: 60,
+                        backgroundImage: AssetImage(
+                          "assets/images/decadep.png",
+                        ),
+                      ),
+                    ),
                     //Text Name
                     //Box Decoration + Container
                     //Text
