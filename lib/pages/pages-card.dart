@@ -92,13 +92,10 @@ class MyCardNight extends StatelessWidget {
                                 BoxShadow(
                                   color: Colors.black.withValues(alpha: 0.2),
                                   blurRadius: 10,
-                                  //Offset (x,y) positif ke kanan
                                   offset: Offset(0, 5),
                                 ),
                               ],
                             ),
-                            //circle kita bisa tabs untuk short-cut
-                            //"circle"
                             child: CircleAvatar(
                               radius: 60,
                               backgroundImage: AssetImage(
@@ -137,7 +134,7 @@ class MyCardNight extends StatelessWidget {
                               ),
                             ),
                           ),
-
+                          SizedBox(height: 15),
                           Row(
                             mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                             children: [
@@ -241,6 +238,27 @@ class MyCardNight extends StatelessWidget {
                 ),
               ),
             ),
+
+            //Master Card
+            Card(
+              elevation: 8,
+              shadowColor: Colors.red,
+              // contoh memotong gradient melengkung
+              // dan jika tidak digunakan maka akan menjadi kotak
+              clipBehavior: Clip.antiAlias,
+              child: Container(
+                // Tambah gradient pada Card
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                    begin: Alignment.centerLeft,
+                    end: Alignment.centerRight,
+                    colors: [Color(0xFF0B2F55), Color(0xFF1E4878)],
+                  ),
+                ),
+                child: Text("text", style: TextStyle(fontSize: 20.0)),
+              ),
+            ),
+            
           ],
         ),
       ),
