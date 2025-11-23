@@ -255,6 +255,7 @@ class MyCardNight extends StatelessWidget {
                   ),
                 ),
                 child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     //Container Image
                     Container(
