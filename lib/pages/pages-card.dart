@@ -247,7 +247,6 @@ class MyCardNight extends StatelessWidget {
               // dan jika tidak digunakan maka akan menjadi kotak
               clipBehavior: Clip.antiAlias,
               child: Container(
-                // Tambah gradient pada Card
                 decoration: BoxDecoration(
                   gradient: LinearGradient(
                     begin: Alignment.centerLeft,
@@ -255,10 +254,17 @@ class MyCardNight extends StatelessWidget {
                     colors: [Color(0xFF0B2F55), Color(0xFF1E4878)],
                   ),
                 ),
-                child: Text("text", style: TextStyle(fontSize: 20.0)),
+                child: Row(
+                  children: [
+                    //Container Image
+                    //Text Name
+                    //Box Decoration + Container
+                    //Text
+                    //Row dentgan 3 row
+                  ],
+                ),
               ),
             ),
-            
           ],
         ),
       ),
