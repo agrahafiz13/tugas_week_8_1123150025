@@ -254,26 +254,33 @@ class MyCardNight extends StatelessWidget {
                     colors: [Color(0xFF0B2F55), Color(0xFF1E4878)],
                   ),
                 ),
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    //Container Image
-                    Container(
-                      decoration: BoxDecoration(shape: BoxShape.circle),
-                      //Circle untuk shortcut
-                      //"Circle"
-                      child: CircleAvatar(
-                        radius: 60,
-                        backgroundImage: AssetImage(
-                          "assets/images/decadep.png",
-                        ),
+                child: Padding(
+                  padding: const EdgeInsets.all(16.0),
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.start,
+                    children: [
+                      // 🔹 Baris Chip Icon + Contactless
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        children: const [
+                          Icon(
+                            Icons.credit_card,
+                            color: Colors.white70,
+                            size: 32,
+                          ),
+                          Icon(
+                            Icons.contactless,
+                            color: Colors.white54,
+                            size: 32,
+                          ),
+                        ],
                       ),
-                    ),
-                    //Text Name
-                    //Box Decoration + Container
-                    //Text
-                    //Row dentgan 3 row
-                  ],
+                      //Text Name
+                      //Box Decoration + Container
+                      //Text
+                      //Row dentgan 3 row
+                    ],
+                  ),
                 ),
               ),
             ),
