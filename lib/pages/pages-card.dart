@@ -258,8 +258,8 @@ class MyCardNight extends StatelessWidget {
                   padding: const EdgeInsets.all(16.0),
                   child: Column(
                     mainAxisAlignment: MainAxisAlignment.start,
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      // 🔹 Baris Chip Icon + Contactless
                       Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: const [
@@ -275,11 +275,9 @@ class MyCardNight extends StatelessWidget {
                           ),
                         ],
                       ),
-
-                      // 🔹 Nomor Kartu
                       const SizedBox(height: 30),
                       const Text(
-                        "4562 1122 4595 7852",
+                        "4889 5060 0683 0974",
                         style: TextStyle(
                           color: Colors.white,
                           fontSize: 22,
@@ -321,7 +319,6 @@ class MyCardNight extends StatelessWidget {
                       ),
                       Row(
                         children: [
-                          // === Expiry Date ===
                           Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
@@ -334,7 +331,7 @@ class MyCardNight extends StatelessWidget {
                               ),
                               SizedBox(height: 4),
                               Text(
-                                "24/2000",
+                                "07/2028",
                                 style: TextStyle(
                                   color: Colors.white,
                                   fontSize: 16,
@@ -359,7 +356,7 @@ class MyCardNight extends StatelessWidget {
                               ),
                               SizedBox(height: 4),
                               Text(
-                                "6986",
+                                "315",
                                 style: TextStyle(
                                   color: Colors.white,
                                   fontSize: 16,
@@ -368,10 +365,7 @@ class MyCardNight extends StatelessWidget {
                             ],
                           ),
 
-                          // === Spacer untuk mendorong Mastercard ke kanan ===
                           Spacer(),
-
-                          // === Mastercard Logo + Text ===
                           Row(
                             children: [
                               SizedBox(width: 10),
