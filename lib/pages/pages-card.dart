@@ -7,7 +7,7 @@ class MyCardNight extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text("Contoh Card - Setting Color")),
-      body: Padding(
+      body: SingleChildScrollView(
         padding: const EdgeInsets.all(16.0),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -275,10 +275,39 @@ class MyCardNight extends StatelessWidget {
                           ),
                         ],
                       ),
-                      //Text Name
-                      //Box Decoration + Container
-                      //Text
-                      //Row dentgan 3 row
+                      // Nama Pengguna + Logo MasterCard
+                      const SizedBox(height: 20),
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        children: [
+                          const Text(
+                            "Agra Alfian Hafiz",
+                            style: TextStyle(color: Colors.white, fontSize: 16),
+                          ),
+                          // Logo Mastercard
+                          Stack(
+                            children: [
+                              Container(
+                                width: 30,
+                                height: 30,
+                                decoration: const BoxDecoration(
+                                  color: Color(0xFFEB001B),
+                                  shape: BoxShape.circle,
+                                ),
+                              ),
+                              Container(
+                                margin: const EdgeInsets.only(left: 15),
+                                width: 30,
+                                height: 30,
+                                decoration: const BoxDecoration(
+                                  color: Color(0xFFF79E1B),
+                                  shape: BoxShape.circle,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
                     ],
                   ),
                 ),
