@@ -275,6 +275,17 @@ class MyCardNight extends StatelessWidget {
                           ),
                         ],
                       ),
+
+                      // 🔹 Nomor Kartu
+                      const SizedBox(height: 30),
+                      const Text(
+                        "4562 1122 4595 7852",
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontSize: 22,
+                          letterSpacing: 3,
+                        ),
+                      ),
                       // Nama Pengguna + Logo MasterCard
                       const SizedBox(height: 20),
                       Row(
@@ -302,6 +313,73 @@ class MyCardNight extends StatelessWidget {
                                 decoration: const BoxDecoration(
                                   color: Color(0xFFF79E1B),
                                   shape: BoxShape.circle,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
+                      Row(
+                        children: [
+                          // === Expiry Date ===
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                "Expiry Date",
+                                style: TextStyle(
+                                  color: Colors.white70,
+                                  fontSize: 14,
+                                ),
+                              ),
+                              SizedBox(height: 4),
+                              Text(
+                                "24/2000",
+                                style: TextStyle(
+                                  color: Colors.white,
+                                  fontSize: 16,
+                                ),
+                              ),
+                            ],
+                          ),
+
+                          // === Jarak antar kolom ===
+                          SizedBox(width: 40),
+
+                          // === CVV ===
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                "CVV",
+                                style: TextStyle(
+                                  color: Colors.white70,
+                                  fontSize: 14,
+                                ),
+                              ),
+                              SizedBox(height: 4),
+                              Text(
+                                "6986",
+                                style: TextStyle(
+                                  color: Colors.white,
+                                  fontSize: 16,
+                                ),
+                              ),
+                            ],
+                          ),
+
+                          // === Spacer untuk mendorong Mastercard ke kanan ===
+                          Spacer(),
+
+                          // === Mastercard Logo + Text ===
+                          Row(
+                            children: [
+                              SizedBox(width: 10),
+                              Text(
+                                "Mastercard",
+                                style: TextStyle(
+                                  color: Colors.white,
+                                  fontSize: 16,
                                 ),
                               ),
                             ],
